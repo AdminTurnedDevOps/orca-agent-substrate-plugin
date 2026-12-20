@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Substrate</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="alerts"></div>
+    <header id="header">
+      <div>
+        <div class="kicker">Substrate</div>
+        <div id="context" class="muted">Loading current-context…</div>
+        <div id="meta" class="muted"></div>
+      </div>
+      <button id="refresh" type="button">Refresh</button>
+    </header>
+    <div id="fatal" class="fatal hidden"></div>
+    <section id="summary" class="summary"></section>
+    <section id="charts"></section>
+    <nav id="tabs" class="tabs">
+      <button type="button" data-tab="actors" class="active">Actors</button>
+      <button type="button" data-tab="workers">Workers</button>
+      <button type="button" data-tab="templates">Templates</button>
+      <button type="button" data-tab="nodes">Nodes</button>
+    </nav>
+    <section id="tables"></section>
+    <script src="./app.js"></script>
+  </body>
+</html>

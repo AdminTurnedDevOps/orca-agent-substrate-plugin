@@ -1,0 +1,140 @@
+html,
+body {
+  margin: 0;
+  background: var(--orca-background);
+  color: var(--orca-foreground);
+  font-family: var(--orca-font-sans);
+  font-size: 12px;
+}
+
+body {
+  padding: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+.muted {
+  color: var(--orca-muted-foreground);
+}
+
+.kicker {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: var(--orca-secondary);
+  color: var(--orca-secondary-foreground);
+  border: 1px solid var(--orca-border);
+  border-radius: var(--orca-radius);
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.alert {
+  background: var(--orca-destructive);
+  color: var(--orca-destructive-foreground);
+  border-radius: var(--orca-radius);
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.fatal {
+  border: 1px solid var(--orca-destructive);
+  color: var(--orca-destructive);
+  border-radius: var(--orca-radius);
+  padding: 8px;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.card {
+  background: var(--orca-card);
+  color: var(--orca-card-foreground);
+  border: 1px solid var(--orca-border);
+  border-radius: var(--orca-radius);
+  padding: 8px;
+}
+
+.card h2,
+.chart h2 {
+  margin: 0 0 6px;
+  font-size: 12px;
+}
+
+.chart {
+  margin-bottom: 12px;
+}
+
+.bar-row {
+  margin-bottom: 8px;
+}
+
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 3px;
+}
+
+.bar {
+  height: 8px;
+  background: var(--orca-muted);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar > span {
+  display: block;
+  height: 100%;
+  background: var(--orca-primary);
+}
+
+.failed {
+  color: var(--orca-destructive);
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin: 8px 0;
+}
+
+.tabs button.active {
+  background: var(--orca-primary);
+  color: var(--orca-primary-foreground);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--orca-border);
+  vertical-align: top;
+}
+
+.empty {
+  color: var(--orca-muted-foreground);
+  padding: 8px 0;
+}
