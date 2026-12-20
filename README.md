@@ -104,7 +104,3 @@ orca plugin dev load .
 ```
 
 Loading a development folder needs the same trusted-worker approval. The development plugin key is `local.substrate-stats`.
-
-## Logo
-
-Plugin icon is Yolo, the Agent Substrate logo by Nan Hockin (Apache-2.0 or CC-BY-4.0). See `assets/NOTICE`. The right-sidebar activity icon is a monochrome silhouette of that logo: Orca sidebar icons are one theme-colored path, not a color PNG.
