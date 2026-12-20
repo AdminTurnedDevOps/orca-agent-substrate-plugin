@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "substrate-stats",
   "name": "Substrate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "description": "Read-only Agent Substrate stats for the kubeconfig current-context.",
   "icon": "assets/icon.png",
